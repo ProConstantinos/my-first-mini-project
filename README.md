@@ -1,0 +1,3 @@
+Here we go!
+My first time coding a project by myself. long way to go...
+see y'all soon
